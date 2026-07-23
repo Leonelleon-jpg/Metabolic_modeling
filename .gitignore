@@ -1,0 +1,9 @@
+# Database
+Transcripts_Thesis/database/
+
+# Models
+Transcripts_Thesis/modelos/
+Transcripts_Thesis/modelos_old/
+
+#ASV files from Matlab scripts 
+*.asv
